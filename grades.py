@@ -9,15 +9,16 @@ def average(marks):
 
 def letter_grade(mark):
     """Return the letter grade for a mark out of 100."""
-    if mark >= 90:
+    if mark <= 80:
         return "A"
-    if mark >= 70:
+    if mark <= 70:
         return "B"
-    if mark >= 60:
+    if mark <= 60:
         return "C"
-    if mark >= 50:
+    if mark <= 50:
         return "D"
-    return "F"
+    else:
+     return "F"
 
 
 if __name__ == "__main__":
